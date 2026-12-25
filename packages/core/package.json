@@ -59,7 +59,7 @@
     "check:package": "node scripts/check-package.mjs && publint --strict && attw --pack --profile esm-only --quiet"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.4.0"
+    "@modelcontextprotocol/server": "2.5.0"
   },
   "peerDependencies": {
     "zod": "^4.2.0"

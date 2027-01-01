@@ -15,9 +15,9 @@
     "docs": "pnpm --filter @usherjs/core build && pnpm --filter @usher/docs dev"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "0.18.5",
-    "@biomejs/biome": "2.6.5",
-    "@changesets/cli": "3.0.3",
+    "@arethetypeswrong/cli": "0.18.6",
+    "@biomejs/biome": "2.6.11",
+    "@changesets/cli": "3.2.0",
     "publint": "0.3.25"
   },
   "engines": {
